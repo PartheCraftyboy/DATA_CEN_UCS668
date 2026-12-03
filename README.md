@@ -2,7 +2,7 @@
 
 ### The Latency vs. Accuracy Simulator
 
-**UCS668 — Edge AI and Robotics: Data Center Vision** · Project 1
+**UCS668 — Edge AI and Robotics: Data Center Vision** · Project 2
 Thapar Institute of Engineering & Technology
 
 A real-time mission-control cockpit for the central trade-off in edge computer
